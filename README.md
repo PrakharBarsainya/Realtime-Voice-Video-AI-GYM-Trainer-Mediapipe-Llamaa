@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/License-MIT-success">
 </p>
 
-An AI-powered real-time fitness coach that uses **MediaPipe Pose Estimation**, **Computer Vision**, **Large Language Models (Groq Llama 3.3)**, and **Text-to-Speech** to provide intelligent workout tracking, form correction, rep counting, and motivational voice coaching.
+An AI-powered real-time fitness coach that uses **MediaPipe Pose Estimation**, **Computer Vision**, **Large Language Models (Groq GPT-OSS 120B)**, and **Text-to-Speech** to provide intelligent workout tracking, form correction, rep counting, and motivational voice coaching.
 
 ---
 
@@ -103,7 +103,7 @@ The AI coach provides real-time spoken feedback such as:
 
 Powered by:
 
-* Groq Llama 3.3 70B
+* Groq GPT-OSS 120B
 * Google Text-to-Speech (gTTS)
 
 ---
@@ -122,7 +122,7 @@ Powered by:
 ### AI
 
 * Groq API
-* Llama 3.3 70B Versatile
+* GPT-OSS 120B
 
 ### Voice
 
